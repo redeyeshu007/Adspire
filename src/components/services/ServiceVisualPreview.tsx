@@ -224,64 +224,6 @@ export function ServiceVisualPreview({ serviceId, className = "" }: ServiceVisua
         </div>
       );
 
-    case "website-technology":
-      return (
-        <div
-          className={`w-full h-full p-5 sm:p-6 rounded-lg bg-[#0c0c0c]/95 border border-white/15 backdrop-blur-md flex flex-col justify-between text-white select-none ${className}`}
-        >
-          {/* Top Browser Chrome Bar */}
-          <div className="flex items-center justify-between pb-3 border-b border-white/10">
-            <div className="flex items-center gap-1.5">
-              <span className="w-2.5 h-2.5 rounded-full bg-red-500/80" />
-              <span className="w-2.5 h-2.5 rounded-full bg-yellow-500/80" />
-              <span className="w-2.5 h-2.5 rounded-full bg-green-500/80" />
-              <span className="text-[10px] font-mono text-white/40 ml-2">adspiremedia.com</span>
-            </div>
-            <span className="text-[9px] font-mono px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
-              100% LIGHTHOUSE
-            </span>
-          </div>
-
-          {/* Responsive Layout Wireframe Mockup */}
-          <div className="relative p-3 my-2 rounded bg-white/[0.02] border border-white/[0.08] flex gap-3 items-center">
-            {/* Desktop Mock */}
-            <div className="flex-1 rounded border border-white/15 bg-black/60 p-2 flex flex-col gap-1.5">
-              <div className="w-12 h-1.5 rounded bg-[#EE4530]" />
-              <div className="w-full h-8 rounded bg-white/[0.04] border border-white/[0.06] flex items-center justify-center">
-                <span className="text-[9px] font-mono text-white/50">MODULAR GRID UI</span>
-              </div>
-              <div className="grid grid-cols-3 gap-1">
-                <div className="h-4 rounded bg-white/[0.04]" />
-                <div className="h-4 rounded bg-white/[0.04]" />
-                <div className="h-4 rounded bg-white/[0.04]" />
-              </div>
-            </div>
-
-            {/* Mobile Device Mock */}
-            <div className="w-16 rounded-md border border-white/20 bg-black/80 p-1.5 flex flex-col gap-1 shrink-0">
-              <div className="w-4 h-1 rounded-full bg-white/30 mx-auto" />
-              <div className="w-full h-10 rounded bg-[#EE4530]/20 border border-[#EE4530]/30" />
-              <div className="w-full h-3 rounded bg-white/[0.06]" />
-              <div className="w-full h-3 rounded bg-white/[0.06]" />
-            </div>
-          </div>
-
-          {/* Tech Stack Badges */}
-          <div className="flex items-center gap-1.5 text-[9px] font-mono text-white/60">
-            <span className="px-1.5 py-0.5 rounded bg-white/[0.06]">NEXT.JS 16</span>
-            <span className="px-1.5 py-0.5 rounded bg-white/[0.06]">REACT 19</span>
-            <span className="px-1.5 py-0.5 rounded bg-white/[0.06]">TAILWIND</span>
-            <span className="px-1.5 py-0.5 rounded bg-white/[0.06]">THREE.JS</span>
-          </div>
-
-          {/* Footer Tags */}
-          <div className="flex items-center justify-between pt-3 border-t border-white/10 text-[10px] font-mono text-white/50">
-            <span>HIGH CONVERSION UI/UX</span>
-            <span>0.4S LOAD TIME</span>
-          </div>
-        </div>
-      );
-
     case "seo-local-growth":
       return (
         <div

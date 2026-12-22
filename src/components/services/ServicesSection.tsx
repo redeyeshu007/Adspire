@@ -86,26 +86,6 @@ export const SERVICES_DATA: ServiceItem[] = [
     ],
   },
   {
-    id: "website-technology",
-    title: "Website & Technology",
-    tagline: "Your Digital Presence Should Work as Good as It Looks.",
-    description:
-      "We build fast, modern and high-converting digital experiences designed for business growth.",
-    itemsLabel: "Services",
-    capabilities: [
-      "Business Websites",
-      "Corporate Websites",
-      "Landing Pages",
-      "E-commerce Websites",
-      "UI/UX Design",
-      "Custom Web Development",
-      "Website Redesign",
-      "Website Maintenance",
-      "Hosting Support",
-      "Business Automation Solutions",
-    ],
-  },
-  {
     id: "seo-local-growth",
     title: "SEO & Local Growth",
     tagline: "Be Found When Your Customers Are Searching.",
@@ -181,19 +161,6 @@ export const SERVICE_THEMES: ServiceTheme[] = [
     headingLetterSpacing: "-0.02em",
     taglineGradient: "from-[#F59E0B] via-[#FBBF24] to-[#FDE68A]",
     atmosphereGlow: "radial-gradient(circle, rgba(245, 158, 11, 0.16) 0%, transparent 70%)",
-  },
-  {
-    id: "website-technology",
-    accent: "#00F0FF",
-    accentSecondary: "#38BDF8",
-    rgb: "0, 240, 255",
-    glow: "rgba(0, 240, 255, 0.30)",
-    fontFamily: "var(--font-syne), var(--font-heading), sans-serif",
-    headingStyle: "normal",
-    headingWeight: 700,
-    headingLetterSpacing: "-0.02em",
-    taglineGradient: "from-[#00F0FF] via-[#38BDF8] to-[#93C5FD]",
-    atmosphereGlow: "radial-gradient(circle, rgba(0, 240, 255, 0.16) 0%, transparent 70%)",
   },
   {
     id: "seo-local-growth",
@@ -681,7 +648,7 @@ export function ServicesSection() {
             aria-hidden="true"
           >
             <defs>
-              {/* Seamless Full-Spectrum Gradient Blending across all 6 services */}
+              {/* Seamless Full-Spectrum Gradient Blending across all 5 services */}
               <linearGradient
                 id="timelineColorBlend"
                 x1="0%"
@@ -691,12 +658,11 @@ export function ServicesSection() {
               >
                 <stop offset="0%" stopColor="#EE4530" stopOpacity="0" />
                 <stop offset="4%" stopColor="#EE4530" stopOpacity="0.8" />
-                <stop offset="14%" stopColor="#EE4530" stopOpacity="1" />
-                <stop offset="31%" stopColor="#FF3366" stopOpacity="1" />
-                <stop offset="48%" stopColor="#F59E0B" stopOpacity="1" />
-                <stop offset="65%" stopColor="#00F0FF" stopOpacity="1" />
-                <stop offset="82%" stopColor="#10B981" stopOpacity="1" />
-                <stop offset="94%" stopColor="#A855F7" stopOpacity="1" />
+                <stop offset="10%" stopColor="#EE4530" stopOpacity="1" />
+                <stop offset="29%" stopColor="#FF3366" stopOpacity="1" />
+                <stop offset="50%" stopColor="#F59E0B" stopOpacity="1" />
+                <stop offset="71%" stopColor="#10B981" stopOpacity="1" />
+                <stop offset="92%" stopColor="#A855F7" stopOpacity="1" />
                 <stop offset="100%" stopColor="#A855F7" stopOpacity="0" />
               </linearGradient>
 
